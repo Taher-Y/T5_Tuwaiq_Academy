@@ -2,7 +2,7 @@
 
 Projects from the **SDAIA × Tuwaiq Academy T5 Data Science & AI Bootcamp** (Riyadh, Jul–Oct 2024, 12 weeks full-time). The portfolio covers the full modern ML stack — data analysis, classical machine learning, deep learning, computer vision, NLP and Transformers — applied mostly to **traffic and road-safety problems**.
 
-> Notebooks were built during the bootcamp and **revised and completed in December 2026**: bugs fixed, missing parts finished and every exam question answered. Notebooks marked 📊 were re-run end-to-end on the real data, so all outputs shown are genuine. Deep-learning notebooks marked ▶️ are ready to run on Google Colab (GPU).
+> Notebooks were built during the bootcamp and **revised and completed in December 2026**: bugs fixed, missing parts finished and every exam question answered. Every notebook was run end-to-end on the real data, so all outputs shown are genuine. Classical-ML notebooks ran locally, and deep-learning notebooks ran on Google Colab with a GPU.
 
 ## 📂 Projects
 
@@ -23,7 +23,7 @@ Projects from the **SDAIA × Tuwaiq Academy T5 Data Science & AI Bootcamp** (Riy
 | 13 | [SMS spam detection](13_spam_detection_bilstm/spam_detection_bilstm.ipynb) 📊 | 7 | Text cleaning, Embedding + BiLSTM | **98.8%** accuracy, spam recall 97.7%, F1 0.955 |
 | 14 | [Masked-language-model fine-tuning](14_mlm_finetuning/mlm_finetuning.ipynb) | 8 | 🤗 Transformers, DistilRoBERTa | Training loss 1.34 |
 
-👥 = team project · 📊 = re-run on real data · ▶️ = ready to run on Colab (GPU)
+👥 = team project · 📊 = re-run end-to-end in December 2026
 
 🏁 **Capstone:** [Riyadh City Trip Planner — traffic prediction & route optimisation](https://github.com/Taher-Y/Riyadh-Traffic-Route-Optimizer)
 
