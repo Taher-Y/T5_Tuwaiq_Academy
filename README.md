@@ -16,7 +16,7 @@ Projects from the **SDAIA × Tuwaiq Academy T5 Data Science & AI Bootcamp** (Riy
 | 06 | [Bus breakdown vs delay — ANN](06_bus_delay_ann/bus_breakdown_ann.ipynb) 📊 | 4 | Keras MLP, class weights, leakage detection, threshold tuning | ROC-AUC 0.979; 95.3% accuracy, breakdown F1 0.80 |
 | 07 | [Traffic-sign recognition (43 classes) — CNN](07_traffic_sign_cnn/traffic_sign_cnn.ipynb) 📊 | 4 | CNN, augmentation, BatchNorm | **98.2%** on a separate unseen image set (99.9% on the held-out split) |
 | 08 | [Traffic jam vs empty street — CNN](08_traffic_jam_image_cnn/traffic_jam_image_cnn.ipynb) 👥 | 4 | CNN, augmentation, Grad-CAM *(team mini-project)* | — |
-| 09 | [Hourly traffic-volume forecasting](09_traffic_volume_forecasting/traffic_volume_forecasting.ipynb) ▶️ | 5 | LSTM vs GRU vs seasonal-naive baseline | — |
+| 09 | [Hourly traffic-volume forecasting](09_traffic_volume_forecasting/traffic_volume_forecasting.ipynb) 📊 | 5 | LSTM vs GRU vs seasonal-naive baseline | GRU: MAE −17%, RMSE −41% vs baseline |
 | 10 | [Vehicle counting at an intersection — YOLO](10_yolo_vehicle_counting/yolo_vehicle_counting.ipynb) ▶️ | 6 | YOLO + ByteTrack, OpenCV, exit ROIs | — |
 | 11 | [Arabic CBOW word embeddings](11_arabic_cbow_embeddings/arabic_cbow_embeddings.ipynb) 👥 | 7 | word2vec (CBOW) from scratch *(team exercise)* | — |
 | 12 | [Arabic sentiment analysis (100k reviews)](12_arabic_sentiment_birnn/arabic_sentiment_birnn.ipynb) | 7 | Arabic preprocessing, Bidirectional RNN | **93.6%** test accuracy |
