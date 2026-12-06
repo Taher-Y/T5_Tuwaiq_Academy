@@ -2,7 +2,7 @@
 
 Projects from the **SDAIA × Tuwaiq Academy T5 Data Science & AI Bootcamp** (Riyadh, Jul–Oct 2024, 12 weeks full-time). The portfolio covers the full modern ML stack — data analysis, classical machine learning, deep learning, computer vision, NLP and Transformers — applied mostly to **traffic and road-safety problems**.
 
-> Notebooks were built during the bootcamp and **revised and completed in December 2026**: bugs fixed, missing parts finished and every exam question answered. Every notebook was run end-to-end on the real data, so all outputs shown are genuine. Classical-ML notebooks ran locally, and deep-learning notebooks ran on Google Colab with a GPU.
+> Notebooks were built during the bootcamp and **revised and completed in December 2026**: bugs fixed, missing parts finished and every exam question answered. All outputs shown come from real runs on the actual data. Classical-ML notebooks ran locally, and deep-learning notebooks ran on Google Colab with a GPU.
 
 ## 📂 Projects
 
