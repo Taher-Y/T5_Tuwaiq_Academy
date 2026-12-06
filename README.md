@@ -13,7 +13,7 @@ Projects from the **SDAIA × Tuwaiq Academy T5 Data Science & AI Bootcamp** (Riy
 | 03 | [Accident-severity classification](03_accident_severity_classification/accident_severity_classification.ipynb) 📊 | 2 | LogReg, Decision Tree, SVM, KNN, imbalance handling | Decision Tree catches 48% of fatal accidents; macro-F1 up to 0.39 |
 | 04 | [Geographic clustering of UK accidents](04_accident_clustering_pca/accident_clustering_pca.ipynb) 📊 | 3 | K-Means, elbow + silhouette, PCA | 4 regions, silhouette 0.545 |
 | 05 | [Traffic-situation prediction with ensembles](05_traffic_jam_ensembles/traffic_jam_ensembles.ipynb) 📊 | 3 | Bagging, Gradient Boosting, Stacking | 89.4% accuracy; time-based validation check |
-| 06 | [Bus breakdown vs delay — ANN](06_bus_delay_ann/bus_breakdown_ann.ipynb) ▶️ | 4 | Keras MLP, class weights, leakage detection | — |
+| 06 | [Bus breakdown vs delay — ANN](06_bus_delay_ann/bus_breakdown_ann.ipynb) 📊 | 4 | Keras MLP, class weights, leakage detection, threshold tuning | ROC-AUC 0.979; 95.3% accuracy, breakdown F1 0.80 |
 | 07 | [Traffic-sign recognition (43 classes) — CNN](07_traffic_sign_cnn/traffic_sign_cnn.ipynb) ▶️ | 4 | CNN, augmentation, BatchNorm | — |
 | 08 | [Traffic jam vs empty street — CNN](08_traffic_jam_image_cnn/traffic_jam_image_cnn.ipynb) 👥 | 4 | CNN, augmentation, Grad-CAM *(team mini-project)* | — |
 | 09 | [Hourly traffic-volume forecasting](09_traffic_volume_forecasting/traffic_volume_forecasting.ipynb) ▶️ | 5 | LSTM vs GRU vs seasonal-naive baseline | — |
