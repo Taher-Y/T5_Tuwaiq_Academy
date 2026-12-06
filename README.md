@@ -25,7 +25,7 @@ Projects from the **SDAIA × Tuwaiq Academy T5 Data Science & AI Bootcamp** (Riy
 
 👥 = team project · 📊 = re-run end-to-end in December 2026
 
-🏁 **Capstone:** [Riyadh City Trip Planner — traffic prediction & route optimisation](https://github.com/Taher-Y/Riyadh-Traffic-Route-Optimizer)
+🏁 **Capstone:** [Riyadh City Trip Planner — traffic prediction & route optimisation](https://github.com/Taher-Y/Riyadh-Traffic-Route-Optimizer) · [live demo](https://riyadh-traffic-route-optimizer-yhaqd85gsvbks9bqqjksi6.streamlit.app/)
 
 ## 🛠️ Tech stack
 `Python` · `Pandas` · `NumPy` · `Matplotlib` · `Seaborn` · `scikit-learn` · `TensorFlow / Keras` · `Ultralytics YOLO` · `OpenCV` · `Hugging Face Transformers` · `NLTK` · `PyArabic` · `statsmodels`
