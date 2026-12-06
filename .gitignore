@@ -5,6 +5,7 @@ __pycache__/
 *.pt
 *.joblib
 *.mp4
+!10_yolo_vehicle_counting/data/YOLO_Video.mp4
 *.zip
 traffic_signs/
 new_signs/
