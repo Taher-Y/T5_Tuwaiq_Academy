@@ -20,7 +20,7 @@ Projects from the **SDAIA × Tuwaiq Academy T5 Data Science & AI Bootcamp** (Riy
 | 10 | [Vehicle counting at an intersection — YOLO](10_yolo_vehicle_counting/yolo_vehicle_counting.ipynb) ▶️ | 6 | YOLO + ByteTrack, OpenCV, exit ROIs | — |
 | 11 | [Arabic CBOW word embeddings](11_arabic_cbow_embeddings/arabic_cbow_embeddings.ipynb) 👥 | 7 | word2vec (CBOW) from scratch *(team exercise)* | — |
 | 12 | [Arabic sentiment analysis (100k reviews)](12_arabic_sentiment_birnn/arabic_sentiment_birnn.ipynb) | 7 | Arabic preprocessing, Bidirectional RNN | **93.6%** test accuracy |
-| 13 | [SMS spam detection](13_spam_detection_bilstm/spam_detection_bilstm.ipynb) ▶️ | 7 | Text cleaning, Embedding + BiLSTM | — |
+| 13 | [SMS spam detection](13_spam_detection_bilstm/spam_detection_bilstm.ipynb) 📊 | 7 | Text cleaning, Embedding + BiLSTM | **98.8%** accuracy, spam recall 97.7%, F1 0.955 |
 | 14 | [Masked-language-model fine-tuning](14_mlm_finetuning/mlm_finetuning.ipynb) | 8 | 🤗 Transformers, DistilRoBERTa | Training loss 1.34 |
 
 👥 = team project · 📊 = re-run on real data · ▶️ = ready to run on Colab (GPU)
