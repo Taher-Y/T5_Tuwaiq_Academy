@@ -1,0 +1,16 @@
+pandas>=2.0
+numpy
+matplotlib
+seaborn
+scikit-learn>=1.3
+statsmodels
+tensorflow>=2.15
+ultralytics
+opencv-python-headless
+pillow
+nltk
+pyarabic
+transformers
+datasets
+gdown
+joblib
