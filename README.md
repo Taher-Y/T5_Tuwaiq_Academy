@@ -17,7 +17,7 @@ Projects from the **SDAIA × Tuwaiq Academy T5 Data Science & AI Bootcamp** (Riy
 | 07 | [Traffic-sign recognition (43 classes) — CNN](07_traffic_sign_cnn/traffic_sign_cnn.ipynb) 📊 | 4 | CNN, augmentation, BatchNorm | **98.2%** on a separate unseen image set (99.9% on the held-out split) |
 | 08 | [Traffic jam vs empty street — CNN](08_traffic_jam_image_cnn/traffic_jam_image_cnn.ipynb) 👥 | 4 | CNN, augmentation, Grad-CAM *(team mini-project)* | — |
 | 09 | [Hourly traffic-volume forecasting](09_traffic_volume_forecasting/traffic_volume_forecasting.ipynb) 📊 | 5 | LSTM vs GRU vs seasonal-naive baseline | GRU: MAE −17%, RMSE −41% vs baseline |
-| 10 | [Vehicle counting at an intersection — YOLO](10_yolo_vehicle_counting/yolo_vehicle_counting.ipynb) ▶️ | 6 | YOLO + ByteTrack, OpenCV, exit ROIs | — |
+| 10 | [Vehicle counting at a roundabout — YOLO](10_yolo_vehicle_counting/yolo_vehicle_counting.ipynb) 📊 | 6 | YOLO + ByteTrack, OpenCV, exit ROIs | 32 exits counted per street in an aerial video |
 | 11 | [Arabic CBOW word embeddings](11_arabic_cbow_embeddings/arabic_cbow_embeddings.ipynb) 👥 | 7 | word2vec (CBOW) from scratch *(team exercise)* | — |
 | 12 | [Arabic sentiment analysis (100k reviews)](12_arabic_sentiment_birnn/arabic_sentiment_birnn.ipynb) | 7 | Arabic preprocessing, Bidirectional RNN | **93.6%** test accuracy |
 | 13 | [SMS spam detection](13_spam_detection_bilstm/spam_detection_bilstm.ipynb) 📊 | 7 | Text cleaning, Embedding + BiLSTM | **98.8%** accuracy, spam recall 97.7%, F1 0.955 |
